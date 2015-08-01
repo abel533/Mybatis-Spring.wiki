@@ -1,0 +1,2 @@
+Welcome to the Mybatis-Spring wiki!
+大哥，我在baseservice这边有疑问，我是用了一个baseMapper代码跟你baseService一样，可是那个Mapper注入有问题
